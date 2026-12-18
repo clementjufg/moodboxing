@@ -1,0 +1,11 @@
+{
+  "name": "Mood Box",
+  "short_name": "Mood Box",
+  "description": "Le jukebox à humeurs : 100 moods, 10 000 titres.",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1c",
+  "theme_color": "#1a1a1c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
